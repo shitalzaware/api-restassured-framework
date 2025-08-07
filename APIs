@@ -1,0 +1,13 @@
+APIS used
+
+1. Finds all available pets (GET)
+	https://petstore.swagger.io/v2/pet/findByStatus?status=available
+	
+2.  Find pet by tag  (GET)
+	https://petstore.swagger.io/v2/pet/9223372036854740000	
+
+3 	Place order (POST)
+	https://petstore.swagger.io/v2/store/order
+	
+4   create user (POST)	
+	https://petstore.swagger.io/v2/user

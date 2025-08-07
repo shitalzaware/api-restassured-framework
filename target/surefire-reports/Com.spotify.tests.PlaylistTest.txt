@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: Com.spotify.tests.PlaylistTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.854 s -- in Com.spotify.tests.PlaylistTest
